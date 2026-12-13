@@ -12,13 +12,13 @@ SQL Server (SSMS) · Power BI · DAX · Power Query
 
 ## Dashboard
 **Home**
-![Home](images/home.png)
+![Home](images/home.jpeg)
 
 **Best / Worst Sellers**
-![Best and Worst Sellers](images/best_worst_sellers.png)
+![Best and Worst Sellers](images/best_worst_sellers.jpeg)
 
 **ABC Analysis**
-![ABC Analysis](images/abc_analysis.png)
+![ABC Analysis](images/abc_analysis.jpeg)
 
 ## Key Insights
 - Orders peak on **Friday & Saturday** evenings, and in **July & January**.
